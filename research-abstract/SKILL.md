@@ -60,9 +60,15 @@ Use manuscript section names or short source passages in the separate audit. If 
 - **Missing conclusion:** If findings are available, offer a clearly identified, conservative proposed interpretation limited to them; distinguish it from a conclusion verified against the manuscript.
 - **Other gaps:** Ask focused questions only where the missing information changes the abstract. Do not fill missing sample sizes, methods, findings, or venue rules from assumptions.
 
-## Output format
+## Output by mode
 
-Honor requests for an abstract only or a specific venue format. Otherwise provide:
+Honor the user's requested format and applicable venue requirements. Disclose material evidence gaps in either mode.
+
+### Writing or revising — default
+
+Provide the abstract draft or revision. If findings are missing, request the actual results rather than producing a finished abstract. Add only brief notes needed to explain material corrections, missing evidence, or verification limits. Do not append the full diagnostic breakdown unless requested.
+
+### Evaluating or auditing
 
 1. **Status:** Ready for drafting, provisional, or blocked by missing findings; identify material gaps.
 2. **Abstract:** A clean paragraph or required structured format. If findings are missing, provide the targeted data request instead of a finished abstract.
@@ -70,4 +76,6 @@ Honor requests for an abstract only or a specific venue format. Otherwise provid
 4. **Evidence audit:** A compact table of substantive claims or numbers, supporting source locations or passages, and verdicts: supported, corrected, conflicting, or unverified. For revisions, identify the correction made.
 5. **Checks and limitations:** Note length compliance, keyword alignment where applicable, and verification limits. If reporting a word count, count the actual final text using an appropriate language-sensitive method.
 
-For worked examples with and without findings, read [the abstract evidence example](references/abstract-example.md) when an example or behavioral check is needed.
+## Example and behavioral check
+
+When an example or evaluation is needed, read [the worked example](references/abstract-example.md) for abstract evidence checks with and without findings. The reference includes sample input, output, and the criterion tested; it need not be loaded for routine drafting.

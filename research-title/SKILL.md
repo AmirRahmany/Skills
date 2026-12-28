@@ -61,9 +61,15 @@ For each problem, briefly identify the problematic phrase and explain it using t
 
 If the research question, topic, or relationship is unclear, ask a focused question. If the method is unknown, provide a neutral provisional title without causal or result-based claims. Do not invent missing scope or findings; state the limitation and propose only what the supplied information supports. Missing findings do not prevent a topic-focused title. Ask only for information that materially changes title selection.
 
-## Output format
+## Output by mode
 
-Use this order by default; honor requests for titles only or a different number of alternatives:
+Honor the user's requested format and applicable venue requirements. Disclose material evidence gaps in either mode.
+
+### Writing or revising — default
+
+Provide one recommended title and, unless the user requests otherwise, two meaningful alternatives. Add only brief notes needed to explain material corrections, missing evidence, or verification limits. Do not append the full diagnostic breakdown unless requested.
+
+### Evaluating or auditing
 
 1. **Research summary:** A, B, C, and D in one phrase each, with unknowns identified.
 2. **Existing title assessment:** If supplied, identify the problem, supporting information from the input, and required correction.
@@ -71,12 +77,6 @@ Use this order by default; honor requests for titles only or a different number 
 4. **Two alternatives:** Meaningfully different emphases without changing the research facts.
 5. **Rationale and limitations:** Briefly explain accuracy, concision, and any missing information.
 
-## Compact example
+## Example and behavioral check
 
-**Fictional input:** A cross-sectional correlational study of social media use and sleep quality among students at University A. Existing title: “The Effect of Social Media Use on Reducing Sleep Quality in University Students.”
-
-**Revision:** “Association Between Social Media Use and Sleep Quality Among University A Students: A Cross-Sectional Study.”
-
-**Reason:** The supplied design supports an association rather than a causal effect. Naming the university preserves the study's scope without asserting a direction or result not supplied.
-
-The core workflow requires no supporting file. If bundled resources are available and a detailed example or test is needed, optionally read the [correlation example](references/correlation-example.md). Otherwise use the compact example above; do not require the missing reference to proceed.
+When an example or evaluation is needed, read [the worked example](references/correlation-example.md) for a title revision that removes unsupported causality. The reference includes sample input, output, and the criterion tested; it need not be loaded for routine drafting.

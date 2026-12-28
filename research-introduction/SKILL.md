@@ -68,12 +68,6 @@ Provide the introduction draft or revision. Add only a brief note when a materia
 4. **Evidence and coherence audit:** A compact table showing the claim or paragraph link, source basis, issue, and correction or requested evidence.
 5. **Limitations:** State the boundaries of source verification and any unverified venue requirements.
 
-## Compact example
+## Example and behavioral check
 
-**Fictional input:** A course report documents that 80 of 200 students stopped participating. The writer claims, “No previous research has investigated motivation-based gamification,” but supplies no studies or search record.
-
-**Response:** The report supports a local participation problem, not an absence of prior research. Please provide the closest relevant studies and passages describing their methods, scope, findings, and limitations. If retaining an absence claim, also provide the search sources, terms, dates, selection criteria, and relevant results so the statement can be bounded to the search performed. Withhold the unsupported gap claim; do not merely soften it to “little attention.”
-
-**Criterion:** Evidence of importance is distinct from evidence of a research gap.
-
-The core workflow requires no supporting file. If bundled resources are available and a detailed example or test is needed, optionally read [the introduction example](references/introduction-example.md). Otherwise use the compact example above; do not require the missing reference to proceed.
+When an example or evaluation is needed, read [the worked example](references/introduction-example.md) for an introduction with an unsupported research gap. The reference includes sample input, output, and the criterion tested; it need not be loaded for routine drafting.

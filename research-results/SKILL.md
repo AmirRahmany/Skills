@@ -50,9 +50,15 @@ List concrete discrepancies with source locations, not just a generic warning. I
 - **Missing uncertainty or tests:** Report descriptive differences as descriptive. Do not manufacture confidence intervals, p-values, or claims of significance.
 - **Missing questions or provenance:** Request the study objective or source-version details when needed to organize findings or resolve conflicts. Clearly mark provisional organization and verification boundaries.
 
-## Output format
+## Output by mode
 
-Honor venue-specific or prose-only requests while disclosing unresolved conflicts. Otherwise provide:
+Honor the user's requested format and applicable venue requirements. Disclose material evidence gaps in either mode.
+
+### Writing or revising — default
+
+Provide the Results draft with the relevant display references. Flag unresolved numerical conflicts and withhold disputed claims rather than guessing. Add only brief notes needed to explain material corrections, missing evidence, or verification limits. Do not append the full diagnostic breakdown unless requested.
+
+### Evaluating or auditing
 
 1. **Status and evidence scope:** What can be reported and what remains missing or disputed.
 2. **Question–finding map:** Question, main finding, and supporting artifact/location.
@@ -61,4 +67,6 @@ Honor venue-specific or prose-only requests while disclosing unresolved conflict
 5. **Separate comments:** Supported interpretation, if requested or appropriate, clearly labeled apart from findings. State when interpretation cannot yet be supported.
 6. **Corrections and limitations:** Identify proposed versus applied changes, dependent claims affected, and artifacts not checked.
 
-For an input, actual worked response, and text–table inconsistency check, read [the numerical consistency example](references/consistency-example.md) when an example or evaluation is needed.
+## Example and behavioral check
+
+When an example or evaluation is needed, read [the worked example](references/consistency-example.md) for a numerical discrepancy between text and table. The reference includes sample input, output, and the criterion tested; it need not be loaded for routine drafting.

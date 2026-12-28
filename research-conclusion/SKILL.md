@@ -84,12 +84,6 @@ Provide the conclusion draft or revision. Add only a brief note when a material 
 4. **Claim audit:** Original phrase; supporting source; valid scope; issue; proposed correction.
 5. **Limitations and next steps:** Unresolved evidence and unperformed checks.
 
-## Compact example
+## Example and behavioral check
 
-**Fictional input:** A cross-sectional convenience sample of 30 volunteers in one course showed a positive association between perceived recommendation relevance and self-reported engagement. The draft claims: “Personalized gamification increases engagement for all university students.”
-
-**Correction:** “Among the 30 volunteers in the studied course, perceived recommendation relevance was positively associated with self-reported engagement.”
-
-**Reason:** The design supports an observed association, not causality or generalization to all students. The findings do not establish whether an intervention improves engagement.
-
-The core workflow requires no supporting file. If bundled resources are available and a detailed example or test is needed, optionally read [the worked generalization example](references/generalization-example.md). Otherwise use the compact example above; do not require the missing reference to proceed.
+When an example or evaluation is needed, read [the worked example](references/generalization-example.md) for a conclusion with unsupported population generalization. The reference includes sample input, output, and the criterion tested; it need not be loaded for routine drafting.

@@ -45,9 +45,15 @@ Check the final set for:
 
 If there is no research text or the central topic is unclear, ask for a short abstract or summary. If only a title or partial excerpt is available, label suggestions provisional and identify which concepts need confirmation. Ask about missing methods only when they materially affect selection. Do not invent findings, populations, techniques, or standard vocabulary labels. A missing abstract prevents an alignment check, not all keyword suggestions; state that limitation explicitly.
 
-## Output format
+## Output by mode
 
-Honor requests for keywords only or a specific venue format. Otherwise provide:
+Honor the user's requested format and applicable venue requirements. Disclose material evidence gaps in either mode.
+
+### Writing or revising — default
+
+Provide the recommended semicolon-separated keyword list. Briefly explain material merges, exclusions, title-complementarity choices, or necessary abstract edits. Add only brief notes needed to explain material corrections, missing evidence, or verification limits. Do not append the full diagnostic breakdown unless requested.
+
+### Evaluating or auditing
 
 1. **Concept map:** Briefly identify the problem, domain or population, and method; mark unknowns.
 2. **Recommended keywords:** One semicolon-separated list, normally 5–7 entries.
@@ -55,4 +61,6 @@ Honor requests for keywords only or a specific venue format. Otherwise provide:
 4. **Abstract alignment:** State which selected terms or equivalents are present and suggest only necessary, supported wording changes.
 5. **Limitations:** Note missing information or unverified venue and vocabulary requirements without implying that checks were performed.
 
-For a worked input, output, and synonym/irrelevance test, read the [keyword selection example](references/keyword-example.md) when an example or evaluation is needed.
+## Example and behavioral check
+
+When an example or evaluation is needed, read [the worked example](references/keyword-example.md) for keyword synonym, relevance, and title-complementarity checks. The reference includes sample input, output, and the criterion tested; it need not be loaded for routine drafting.
