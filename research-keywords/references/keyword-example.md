@@ -40,13 +40,17 @@ Online learning; Gamification; Learner motivation; Recommendation systems; Perso
 
 **Added term — Personalization:** Keep because adapting game elements is the central problem, distinct from the motivation information used to make those adaptations.
 
+### Title complementarity
+
+“Recommendation systems” and “Student engagement” add method and outcome concepts absent from the title. The other terms overlap with central title concepts and are retained for accurate coverage, not because overlap is mandatory. No venue rule excluding overlap was supplied; terms are not replaced with obscure synonyms merely to avoid it.
+
 ### Abstract alignment
 
 All six selected terms or clear equivalents already appear in the abstract. “Recommendation systems” corresponds to “recommendation system.” No wording change is needed, and repeating keywords would add no information.
 
 ### Limitations
 
-The six-entry list meets the class guideline. Venue-specific rules, controlled vocabulary status, and search frequency have not been verified. The list does not imply a causal improvement in engagement.
+The six-entry list meets the flexible default count. Venue-specific rules, controlled vocabulary status, and search frequency have not been verified. The list does not imply a causal improvement in engagement.
 
 ## Criterion tested and outcome
 
