@@ -23,7 +23,7 @@ Findings are unnecessary for a topic-focused proposal title. A title asserting a
 
 ## Writing steps
 
-1. **Extract:** Identify the four elements taught in the class and mark unknowns:
+1. **Extract:** Identify the four core elements and mark unknowns:
 
    | Element | Guiding question |
    | --- | --- |
@@ -36,10 +36,11 @@ Findings are unnecessary for a topic-focused proposal title. A title asserting a
 
 2. **Set the claim limit:** Determine what wording the methods and evidence support. For a purely correlational study, flag causal wording such as “effect,” “impact,” “causes,” “leads to,” or “reduces,” and replace it with “relationship,” “association,” or “correlation” as appropriate. Statistical significance alone does not establish causality. Causal wording in the original research question does not justify repeating it in the title. A causal claim requires justification appropriate to the design and evidence; naming a method alone is insufficient.
 
-3. **Compose:** Center the contribution and objective; include method and context where they convey essential information. Treat the class patterns as composition aids, not mandatory templates:
+3. **Compose:** Center the contribution and objective; include method and context where they convey essential information. Treat the reference patterns as composition aids, not mandatory templates:
 
    - `Introducing [A] to [B] through [C] in [D]`
    - `[C]-based [A] for [B] in [D]`
+   - For qualitative, theoretical, or review papers: `[Phenomenon or question] in [context]: A [supported approach or contribution]` (for example, a qualitative exploration, conceptual analysis, or literature review). Use only the study type and scope actually supported by the research.
    - For correlational studies: `Association between [variable 1] and [variable 2] among [population]: A [design] study`
 
 4. **Compress:** Replace vague or promotional wording such as “novel,” “excellent,” and “highly effective” with a documented property, or remove it. Retain terminology needed by the research audience; avoid unnecessary jargon and unfamiliar abbreviations. Do not impose a fixed word count; follow supplied venue limits. When shortening, consider removing D first, but retain it if omission would imply unsupported generality or remove a relevant special-issue topic. Preserve the core contribution A wherever possible.
@@ -70,4 +71,12 @@ Use this order by default; honor requests for titles only or a different number 
 4. **Two alternatives:** Meaningfully different emphases without changing the research facts.
 5. **Rationale and limitations:** Briefly explain accuracy, concision, and any missing information.
 
-When an example or test is needed, read the [correlation example](references/correlation-example.md) for a sample input, output, and assessment of unsupported causal wording.
+## Compact example
+
+**Fictional input:** A cross-sectional correlational study of social media use and sleep quality among students at University A. Existing title: “The Effect of Social Media Use on Reducing Sleep Quality in University Students.”
+
+**Revision:** “Association Between Social Media Use and Sleep Quality Among University A Students: A Cross-Sectional Study.”
+
+**Reason:** The supplied design supports an association rather than a causal effect. Naming the university preserves the study's scope without asserting a direction or result not supplied.
+
+The core workflow requires no supporting file. If bundled resources are available and a detailed example or test is needed, optionally read the [correlation example](references/correlation-example.md). Otherwise use the compact example above; do not require the missing reference to proceed.
