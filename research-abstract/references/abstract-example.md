@@ -24,7 +24,7 @@ This is fictional teaching material. The outputs below apply the skill to two ve
 
 **Abstract:**
 
-This study examined the association between motivation-based gamification recommendations and student engagement in online learning. A cross-sectional observational study used questionnaire responses and platform logs from students in an undergraduate course at University A. Pearson correlation analysis indicated a positive association between recommendation relevance and engagement. The findings suggest that learner motivation may inform gamification personalization, although the study design does not establish causality and the single-course setting limits generalization.
+This study examined the association between motivation-based gamification recommendations and student engagement in online learning. A cross-sectional observational study used questionnaire responses and platform logs from 120 students in an undergraduate course at University A. Pearson correlation analysis indicated a positive association between recommendation relevance and engagement (r = 0.32, p = 0.01). The findings suggest that learner motivation may inform gamification personalization, although the study design does not establish causality and the single-course setting limits generalization.
 
 **BPMRC map:** Background omitted for concision; Purpose in the first sentence; Methodology in the second and third sentences; Results in the third sentence; Conclusion and limitations in the final sentence.
 
@@ -34,13 +34,13 @@ This study examined the association between motivation-based gamification recomm
 | --- | --- | --- |
 | Motivation-based recommendations and engagement were investigated | Introduction excerpt | Supported; retained as the purpose. |
 | Cross-sectional observational design using questionnaires and logs at University A | Methods excerpt | Supported; retained essential design and context. |
-| Positive association | Results excerpt: r = 0.32, p = 0.01 | Supported; retained direction without incidental numerical detail under the class criteria. |
+| Positive association | Results excerpt: r = 0.32, p = 0.01 | Supported; retained the reported coefficient and p-value. No confidence interval was supplied, so none was added. |
 | “Increases engagement by 32%” | Results excerpt reports a correlation coefficient, not percentage change | Corrected; removed the percentage improvement claim. A coefficient of 0.32 is not a 32% improvement. |
 | “Proves” a causal effect | Methods and Discussion excerpts | Corrected; replaced with an association and a tentative implication. |
 | “Across universities” | Methods and Discussion specify one course at University A | Corrected; restricted the setting and retained the generalization limit. |
 | Motivation may inform personalization | Discussion excerpt | Supported as a tentative interpretation, not a demonstrated intervention benefit. |
 
-**Checks and limitations:** The abstract meets the requested length range, includes the supplied keywords naturally, and contains no citations or external table references. Background is omitted to prioritize purpose, methods, findings, and interpretation. The full manuscript was not supplied.
+**Checks and limitations:** The abstract meets the requested length range, includes the supplied keywords naturally, and contains no citations or external table references. Background is omitted to prioritize purpose, methods, findings, and interpretation. The sample size and principal quantitative result are retained; a confidence interval was not supplied. The full manuscript was not supplied.
 
 ## Case 2 — Same request without findings
 
