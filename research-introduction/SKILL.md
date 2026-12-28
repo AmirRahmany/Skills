@@ -7,7 +7,7 @@ description: Write, revise, and evaluate academic research introductions that co
 
 ## Purpose
 
-Build a logical, evidence-supported path from the research area to the specific study. Explain why the study is needed, rather than relying on promotional language. Use the user's requested language; otherwise match the research material. This skill applies across disciplines and requires no knowledge of the workshop.
+Build a logical, evidence-supported path from the research area to the specific study. Explain why the study is needed, rather than relying on promotional language. Use the user's requested language; otherwise match the research material.
 
 ## Required inputs
 
@@ -25,7 +25,7 @@ A source list alone does not establish what its studies found or omitted. Do not
 
 1. **Map the evidence:** Identify which supplied material supports the context, literature synthesis, gap, and objective. Resolve material contradictions or mark them as unresolved. Assess whether the proposed gap follows from the reviewed evidence before drafting it as fact.
 2. **Move 1 — Establish importance:** Introduce the research area and explain the problem's significance using supported facts, characteristics, or trends. Keep this brief for established topics; explain more context for unfamiliar topics. Do not invent publication-growth figures or use exaggerated importance claims.
-3. **Move 2 — Position prior work:** Explain what relevant studies have established. Prefer a thematic synthesis when the material supports one; an author-centered account is acceptable when needed. Under the class criteria, preserve chronological progression within each theme or author-centered sequence using verified dates. Do not invent dates to create an order. Distinguish findings from limitations and avoid implying an exhaustive review from a small source set.
+3. **Move 2 — Position prior work:** Explain what relevant studies have established. Prefer a thematic synthesis when the material supports one; an author-centered account is acceptable when needed. Prefer chronological progression when explaining how a theme developed. Use conceptual, methodological, or debate-based ordering when it makes the argument clearer; follow an explicit user or venue requirement for chronological ordering. Keep the chosen organization clear and use verified dates without inventing them. Distinguish findings from limitations and avoid implying an exhaustive review from a small source set.
 4. **Move 3 — Establish the gap:** Identify the specific unresolved issue supported by Move 2. A gap may involve conflicting or uncertain findings, an unexamined question, or an extension to a new setting. For an extension, explain why the setting difference matters rather than treating a new location alone as sufficient justification. Use respectful, qualified language proportional to the evidence. “Little attention” and “not fully investigated” still require support; hedging does not repair an unsupported claim that no research exists. Bound negative claims to the sources or documented search actually examined.
 5. **Move 4 — State the purpose and question:** State explicitly what the study aims to investigate and how it addresses all or part of the gap. Formulate a specific research question naming the relevant concepts or variables, population or domain, and relationship or task where appropriate. Ensure the proposed methods can answer it; do not make a correlational question causal. Distinguish intended contributions from demonstrated results and qualify potential applications. Do not treat modal verbs as a universal fixed scale of certainty; select wording appropriate to the actual claim.
 6. **Move 5 — Optional roadmap:** Include a short guide when it helps readers navigate an unusual or complex paper and the actual structure is supplied. Omit it when unnecessary or space is limited. Do not invent section numbers or contents.
@@ -52,14 +52,28 @@ If importance is established but the gap is not documented, do not produce a sub
 
 Ask only for evidence relevant to the specific claim; do not demand a full systematic review for an ordinary introduction. Request missing objectives or scope when they materially affect the question. If sources are unavailable, offer a clearly provisional context/objective draft and mark the gap as unverified outside the prose. Do not disguise an unsupported literature claim with softer wording. A research question may be proposed provisionally without claiming its novelty has been established.
 
-## Output format
+## Output by mode
 
-Honor requests for a particular venue format or introduction only, while still disclosing material evidence gaps. Otherwise provide:
+Honor requests for a particular venue format, introduction only, or a full audit. Disclose material evidence gaps in either mode.
+
+### Writing or revising — default
+
+Provide the introduction draft or revision. Add only a brief note when a material correction, missing evidence, or verification limit requires explanation. If the gap is unsupported, request the specific evidence needed and optionally provide a clearly labeled partial draft; do not present it as submission-ready. Do not append the diagnostic breakdown unless requested.
+
+### Evaluating or auditing
 
 1. **Status and gaps:** Ready, provisional, or blocked from a final gap claim; identify missing inputs.
-2. **Introduction:** A coherent draft when evidence permits. If not, give targeted evidence requests and optionally a clearly labeled partial draft.
+2. **Assessment and proposed introduction:** Explain the principal issues and provide a coherent revision when evidence permits, or targeted evidence requests and an optional partial draft.
 3. **Move map:** Locate Moves 1–4 and the research question; identify any optional roadmap or interleaved moves.
 4. **Evidence and coherence audit:** A compact table showing the claim or paragraph link, source basis, issue, and correction or requested evidence.
 5. **Limitations:** State the boundaries of source verification and any unverified venue requirements.
 
-For a worked input, output, and unsupported-gap test, read [the introduction example](references/introduction-example.md) when an example or evaluation is needed.
+## Compact example
+
+**Fictional input:** A course report documents that 80 of 200 students stopped participating. The writer claims, “No previous research has investigated motivation-based gamification,” but supplies no studies or search record.
+
+**Response:** The report supports a local participation problem, not an absence of prior research. Please provide the closest relevant studies and passages describing their methods, scope, findings, and limitations. If retaining an absence claim, also provide the search sources, terms, dates, selection criteria, and relevant results so the statement can be bounded to the search performed. Withhold the unsupported gap claim; do not merely soften it to “little attention.”
+
+**Criterion:** Evidence of importance is distinct from evidence of a research gap.
+
+The core workflow requires no supporting file. If bundled resources are available and a detailed example or test is needed, optionally read [the introduction example](references/introduction-example.md). Otherwise use the compact example above; do not require the missing reference to proceed.
